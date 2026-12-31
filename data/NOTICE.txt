@@ -1,0 +1,31 @@
+TalkRig Lite, program code: GPL-3.0-or-later, (c) 2026 Rigsmith.
+Data in this folder that others made:
+- template.npz, the head: MakeHuman / MPFB, CC0 1.0 (makehumancommunity.org). Changed: averaged, head only.
+- template.npz, 2 of the 5 face shapes: "faceunits01" by Mika Suominen, CC0 1.0 (github.com/makehumancommunity/extra-targets).
+- template.npz, 3 of the 5 face shapes: ICT-FaceKit light (github.com/ICT-VGL/ICT-FaceKit), MIT License, text below. Changed: carried onto the head above.
+- face.npz: the face landmark model of MediaPipe, (c) Google, Apache License 2.0 (github.com/google-ai-edge/mediapipe, apache.org/licenses/LICENSE-2.0). Changed: stored as numpy arrays, unused outputs left out.
+- icon.png: made by Rigsmith from a picture of the sample character, whose head is ICT-FaceKit (MIT, text below).
+CC0 1.0: creativecommons.org/publicdomain/zero/1.0
+
+ICT-FaceKit:
+MIT License
+
+Copyright (c) 2020 USC Institute for Creative Technologies
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

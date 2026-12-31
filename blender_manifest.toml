@@ -1,0 +1,11 @@
+schema_version = "1.0.0"
+id = "talkrig_lite"
+version = "0.5.1"
+name = "TalkRig Lite"
+tagline = "Free: your own character blinks, opens the mouth and smiles"
+maintainer = "Rigsmith"
+type = "add-on"
+blender_version_min = "4.5.0"
+license = ["SPDX:GPL-3.0-or-later"]
+copyright = ["2026 Rigsmith"]
+tags = ["Rigging", "Animation", "Mesh"]
